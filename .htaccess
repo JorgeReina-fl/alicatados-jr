@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.alicatadosjr\.com$ [NC]
+RewriteRule ^(.*)$ http://alicatadosjr.com/$1 [L,R=301]
